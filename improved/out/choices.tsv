@@ -1,0 +1,9 @@
+id	choice	option_taken	alternative	place_in_paper	switch	matters_for_main_number
+C1	rate in the robot share of income	gross rental rate r^Z	net rate r^Z - delta	Section 3.4, eqs. 1 and 5 (WP pages 12 to 14)	robot_share_rate	yes: the net rate gives 159.0 and 0.42 at sigma 3
+C2	steady-state rental rate	1/beta - 1 + delta = 0.0917	none read	eqs. 4 and 5 (WP page 12), Table 1	rate_includes_depreciation	no: e is refitted and the result is unchanged
+C3	sigma = 1	Cobb-Douglas limit L^e (bZ)^(1-e)	none	WP page 13	none	sets the 4.7 row only
+C4	GDP per capita	domestic output over total labor (L + S = 1)	GNI	Table 3 title, footnote 21	none	no for GDP; GNI would differ after the transition
+C5	two-skill calibration	e and A_D fitted to the same two targets; Table 2 endowments	none	Section 3.7 (WP pages 22 to 24)	none	no (secondary model)
+C6	transition timing	period 0 = initial steady state; b known from period 0 and rising in periods 1 to 4; K and Z of period t follow the rate of period t; 200 periods	b rising from period 0; longer horizon	Section 3.6 and Appendix A (WP pages 18, 37)	transition_first_step, transition_periods	no (secondary)
+C7	Euler timing	C(t+1)/C(t) = beta (1 + r(t+1)) with r(t+1) paid on assets bought in t	the printed index r(t)	eq. 4 and the budget eq. 1 (WP page 12)	none	no (secondary)
+C8	two-sector model	not rebuilt	fit the consumption weight iota	Section 4 (iota not printed in either version)	none	no

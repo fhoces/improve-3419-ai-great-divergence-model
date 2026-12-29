@@ -1,0 +1,39 @@
+MAIN VERDICT: MISS (one-sector model, sigma 3, Table 3: advanced 38.9 and developing 0.1)
+MAIN  one_skill sigma 3 A: ours 38.8995  printed 38.9  rule band4  PASSED  (Table 3 column 3 (WP page 24; JME Table 3))
+MAIN  one_skill sigma 3 D: ours 0.1490  printed 0.1  rule band4+round1  FAILED [outside the 4 percent band (+49.0 percent)]  (Table 3 column 2)
+(Open question only, not the frozen rule: judged by rounding alone, the main number would be a MATCH.)
+
+ALL CHECKS
+MAIN  one_skill sigma 3 A: ours 38.8995  printed 38.9  rule band4  PASSED  (Table 3 column 3 (WP page 24; JME Table 3))
+MAIN  one_skill sigma 3 D: ours 0.1490  printed 0.1  rule band4+round1  FAILED [outside the 4 percent band (+49.0 percent)]  (Table 3 column 2)
+gdp   one_skill sigma 2 A: ours 14.5275  printed 14.5  rule band4  PASSED  (Table 3 column 3)
+gdp   one_skill sigma 2 D: ours 0.9338  printed 0.9  rule band4+round1  PASSED  (Table 3 column 2)
+gdp   one_skill sigma 1 A: ours 4.6501  printed 4.7  rule band4+round1  PASSED  (Table 3 column 3)
+gdp   one_skill sigma 1 D: ours 4.6501  printed 4.7  rule band4+round1  PASSED  (Table 3 column 2)
+gdp   two_skill sigma 1 A: ours 4.6501  printed 4.7  rule band4+round1  PASSED  (Table 3 column 5)
+gdp   two_skill sigma 1 D: ours 4.6501  printed 4.7  rule band4+round1  PASSED  (Table 3 column 4)
+gdp   two_skill sigma 2 A: ours 12.5708  printed 12.6  rule band4  PASSED  (Table 3 column 5)
+gdp   two_skill sigma 2 D: ours 0.7379  printed 0.7  rule band4+round1  FAILED [outside the 4 percent band (+5.4 percent)]  (Table 3 column 4)
+gdp   two_skill sigma 3 A: ours 23.5337  printed 23.5  rule band4  PASSED  (Table 3 column 5)
+gdp   two_skill sigma 3 D: ours 0.0902  printed 0.1  rule band4+round1  FAILED [outside the 4 percent band (-9.8 percent)]  (Table 3 column 4)
+A_D   one_skill sigma 1 D: ours 0.1917  printed 0.19  rule band4+round2  PASSED  (text WP page 24 ("about 0.19"))
+A_D   one_skill sigma 2 D: ours 0.1857  printed 0.19  rule band4+round2  PASSED  (text WP page 24 ("about 0.19"))
+A_D   one_skill sigma 3 D: ours 0.1829  printed 0.19  rule band4+round2  FAILED [does not round to the printed digits]  (text WP page 24 ("about 0.19"))
+A_D   two_skill sigma 1 D: ours 0.3891  printed 0.38  rule band4+round2  FAILED [does not round to the printed digits]  (text WP page 24 ("about 0.38"))
+A_D   two_skill sigma 2 D: ours 0.3733  printed 0.38  rule band4+round2  FAILED [does not round to the printed digits]  (text WP page 24 ("about 0.38"))
+A_D   two_skill sigma 3 D: ours 0.3671  printed 0.38  rule band4+round2  FAILED [does not round to the printed digits]  (text WP page 24 ("about 0.38"))
+calib one_skill sigma 1: robot share A 0.040000 (target 0.04), GDP ratio 15.000000 (target 15)  PASSED
+calib one_skill sigma 2: robot share A 0.040000 (target 0.04), GDP ratio 15.000000 (target 15)  PASSED
+calib one_skill sigma 3: robot share A 0.040000 (target 0.04), GDP ratio 15.000000 (target 15)  PASSED
+calib two_skill sigma 1: robot share A 0.040000 (target 0.04), GDP ratio 15.000000 (target 15)  PASSED
+calib two_skill sigma 2: robot share A 0.040000 (target 0.04), GDP ratio 15.000000 (target 15)  PASSED
+calib two_skill sigma 3: robot share A 0.040000 (target 0.04), GDP ratio 15.000000 (target 15)  PASSED
+fig5  A_D inside the drawn range 0.18 to 0.20: [0.1917, 0.1857, 0.1829]  PASSED
+fig5  e inside 0.92 to 0.98 and rising with sigma: [0.9385, 0.9578, 0.9711]  PASSED
+fig6  robot share of D is 4 percent at sigma 1, lower than A (labor share higher) for sigma > 1, falling with sigma: [0.04, 0.003, 0.00021]  PASSED
+trans sigma 3: GDP of D falls in the short run (min -7.38 percent in period 4)  PASSED
+trans sigma 3: D lends (net assets up to 16.8 percent of world GDP; positive at the end)  PASSED
+trans sigma 3: capital of D below its initial level for 128 periods ("an extended period")  PASSED
+info  transition sigma 1: min GDP D 0.00, A 0.00; peak interest rate 0.0441; market excess 2.0e-12
+info  transition sigma 2: min GDP D -3.85, A 0.00; peak interest rate 0.0499; market excess 6.3e-12
+info  transition sigma 3: min GDP D -7.38, A 0.00; peak interest rate 0.0558; market excess 1.9e-12

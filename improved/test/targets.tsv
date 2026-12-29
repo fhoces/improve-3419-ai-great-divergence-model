@@ -1,0 +1,19 @@
+check	model	sigma	region	printed	rule	place
+MAIN	one_skill	3	A	38.9	band4	Table 3 column 3 (WP page 24; JME Table 3)
+MAIN	one_skill	3	D	0.1	band4+round1	Table 3 column 2
+gdp	one_skill	2	A	14.5	band4	Table 3 column 3
+gdp	one_skill	2	D	0.9	band4+round1	Table 3 column 2
+gdp	one_skill	1	A	4.7	band4+round1	Table 3 column 3
+gdp	one_skill	1	D	4.7	band4+round1	Table 3 column 2
+gdp	two_skill	1	A	4.7	band4+round1	Table 3 column 5
+gdp	two_skill	1	D	4.7	band4+round1	Table 3 column 4
+gdp	two_skill	2	A	12.6	band4	Table 3 column 5
+gdp	two_skill	2	D	0.7	band4+round1	Table 3 column 4
+gdp	two_skill	3	A	23.5	band4	Table 3 column 5
+gdp	two_skill	3	D	0.1	band4+round1	Table 3 column 4
+A_D	one_skill	1	D	0.19	band4+round2	text WP page 24 ("about 0.19")
+A_D	one_skill	2	D	0.19	band4+round2	text WP page 24 ("about 0.19")
+A_D	one_skill	3	D	0.19	band4+round2	text WP page 24 ("about 0.19")
+A_D	two_skill	1	D	0.38	band4+round2	text WP page 24 ("about 0.38")
+A_D	two_skill	2	D	0.38	band4+round2	text WP page 24 ("about 0.38")
+A_D	two_skill	3	D	0.38	band4+round2	text WP page 24 ("about 0.38")

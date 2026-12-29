@@ -1,0 +1,29 @@
+# Improvement of "Will the AI Revolution Cause a Great Divergence?" (Alonso, Berg, Kothari, Papageorgiou and Rehman)
+
+IMF Working Paper 20/184, September 2020 (also Journal of Monetary Economics 127, 2022, pages 18 to 37).
+
+**What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
+
+This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the paper
+by the census project, that calibrates the paper's two-region model with robots (one sector, with one or two skill levels) on the parameters the
+paper prints, and computes the long-run change in GDP per person after robot productivity doubles. It checks the results against Table 3. With an
+elasticity of 3 it gives 38.90 percent for the advanced region (38.9 printed) and 0.149 percent for the developing region (0.1 printed). The second
+number rounds to the printed one but lies outside the census match rule, so the main number counts as a miss. It also computes the transition with
+open capital accounts. Everything is in `improved/`. It holds none of the authors' materials.
+
+## Where to get the original materials
+
+- **The paper**: IMF Working Paper 20/184, https://doi.org/10.5089/9781513556505.001. The journal version is at
+  https://doi.org/10.1016/j.jmoneco.2022.01.004 (behind a paywall).
+- **Code and data of the authors**: none published for this paper. Section 2 of the report lists the places searched.
+- **Inputs**: no data. The parameter values are printed in Tables 1 and 2 and Sections 3.4 to 3.6 of the working paper; they are typed in
+  `improved/inputs/parameters.tsv` and `improved/inputs/scenarios.tsv`, each with its table and page.
+
+## Running
+
+Python 3.11 with NumPy and SciPy. From `improved/`:
+
+    python3 code/run_all.py inputs                   # long run, transition, checks and tests, about ten seconds
+    python3 code/run_all.py inputs --no-transition   # long run, checks and tests only
+
+The first lines printed, and the first lines of `out/checks.txt`, give the main verdict.

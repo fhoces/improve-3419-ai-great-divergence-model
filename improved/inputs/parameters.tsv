@@ -1,0 +1,21 @@
+name	value	description	source
+beta	0.96	discount factor	Table 1, WP page 15 (JME Table 1)
+tau	1	inter-temporal elasticity of substitution	Table 1, WP page 15 (JME Table 1)
+deltaK	0.05	depreciation rate for capital	Table 1, WP page 15 (JME Table 1)
+deltaZ	0.05	depreciation rate for robots	Table 1, WP page 15 (JME Table 1)
+alpha	0.35	share of capital in production function (one-skill model)	Table 1, WP page 15 (JME Table 1)
+L_D	1	labor in the developing economy (one-skill model)	Table 1, WP page 15 (JME Table 1)
+L_A	1	labor in the advanced economy (one-skill model)	Table 1, WP page 15 (JME Table 1)
+A_A	1	TFP in the advanced economy	Table 1, WP page 15 (JME Table 1)
+b0	0.1	initial robot productivity	Table 1, WP page 15 (JME Table 1)
+B0	0	initial asset holdings	Table 1, WP page 15 (JME Table 1)
+alphaK	0.35	share of capital in production function (two-skill model)	Table 2, WP page 24 (JME Table 2)
+alphaS	0.30	share of skill in production function (two-skill model)	Table 2, WP page 24 (JME Table 2)
+L_D_2	0.98	unskilled labor in the developing economy (two-skill model)	Table 2, WP page 24 (JME Table 2)
+S_D_2	0.02	skilled labor in the developing economy (two-skill model)	Table 2, WP page 24 (JME Table 2)
+L_A_2	0.70	unskilled labor in the advanced economy (two-skill model)	Table 2, WP page 24 (JME Table 2)
+S_A_2	0.30	skilled labor in the advanced economy (two-skill model)	Table 2, WP page 24 (JME Table 2)
+gdp_ratio_target	15	GDP per capita of A over D in the initial steady state	Section 3.4, WP page 14
+robot_share_target	0.04	robot share of income r^Z Z_A / Y_A in A	Section 3.4, WP pages 14 to 15
+b_multiplier	2	robot productivity doubles	Section 3.5, WP page 16
+transition_steps	4	periods over which b doubles in equal steps	Section 3.6, WP page 18
