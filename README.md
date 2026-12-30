@@ -8,7 +8,8 @@ This repository holds one improvement made by the census of quantitative analyse
 by the census project, that calibrates the paper's two-region model with robots (one sector, with one or two skill levels) on the parameters the
 paper prints, and computes the long-run change in GDP per person after robot productivity doubles. It checks the results against Table 3. With an
 elasticity of 3 it gives 38.90 percent for the advanced region (38.9 printed) and 0.149 percent for the developing region (0.1 printed). The second
-number rounds to the printed one but lies outside the census match rule, so the main number counts as a miss. It also computes the transition with
+number rounds to the printed one but lies 49 percent above it, outside the census match rule (within 10 percent since 29 December 2026),
+so the main number counts as a miss. It also computes the transition with
 open capital accounts. Everything is in `improved/`. It holds none of the authors' materials.
 
 ## Where to get the original materials
